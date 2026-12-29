@@ -1,0 +1,221 @@
+name: Windows installer
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rust stable MSVC
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+          components: rustfmt
+
+      - name: Cache Cargo
+        uses: Swatinem/rust-cache@v2
+
+      - name: Cache model packs
+        uses: actions/cache@v4
+        with:
+          path: build/models
+          key: ttpacks-${{ hashFiles('manifest/bundled.sha256') }}
+
+      - name: Fetch and verify pinned model packs
+        shell: pwsh
+        run: ./scripts/fetch-models.ps1 -Out build/models
+
+      - name: Format check
+        run: cargo fmt --all -- --check
+
+      - name: Unit and integration tests
+        run: cargo test --release --target x86_64-pc-windows-msvc
+
+      - name: Model integration test
+        shell: pwsh
+        run: |
+          $env:TINYASRSUB_MODELS_DIR = "$PWD\build\models"
+          $env:TINYASRSUB_PACKS_DIR = "$env:RUNNER_TEMP\packs-test"
+          cargo test --release --target x86_64-pc-windows-msvc --test model -- --ignored --nocapture
+
+      - name: Build release with embedded English and Persian packs
+        shell: pwsh
+        run: |
+          $env:TINYASRSUB_EMBED_DIR = "$PWD\build\models"
+          cargo build --release --target x86_64-pc-windows-msvc --features embed-models --bins
+
+      - name: Offline smoke test of the embedded model
+        shell: pwsh
+        run: |
+          $bin = "target\x86_64-pc-windows-msvc\release"
+          New-Item -ItemType Directory -Force -Path empty-models | Out-Null
+          $env:TINYASRSUB_MODELS_DIR = "$PWD\empty-models"
+          $env:TINYASRSUB_PACKS_DIR = "$env:RUNNER_TEMP\packs-smoke"
+          & "$bin\tinyasrsub-cli.exe" spike "Hey, are you coming tonight?"
+          if ($LASTEXITCODE -ne 0) { throw "spike failed" }
+          New-Item -ItemType Directory -Force -Path dist\samples | Out-Null
+          & "$bin\tinyasrsub-cli.exe" translate tests\samples\sample_bom_crlf.srt --out dist\samples\sample.fa.srt
+          if ($LASTEXITCODE -ne 0) { throw "translate failed" }
+          & "$bin\tinyasrsub-cli.exe" translate tests\samples\sample_bom_crlf.srt --tone formal --out dist\samples\sample.formal.fa.srt
+          $out = Get-Content -Raw -Encoding utf8 dist\samples\sample.fa.srt
+          if (-not $out.Contains('<font color="#FFA500">')) { throw "orange color code missing" }
+          Get-Content -Encoding utf8 dist\samples\sample.fa.srt
+          Get-Content -Encoding utf8 dist\samples\sample.formal.fa.srt
+
+      - name: Japanese and Turkish language packs
+        shell: pwsh
+        run: |
+          $bin = "target\x86_64-pc-windows-msvc\release"
+          $env:TINYASRSUB_MODELS_DIR = "$PWD\empty-models"
+          $env:TINYASRSUB_PACKS_DIR = "$env:RUNNER_TEMP\packs-smoke"
+          [IO.File]::WriteAllText("$PWD\ja.srt", "1`r`n00:00:01,000 --> 00:00:03,000`r`nおはようございます。今日はいい天気ですね。`r`n", [Text.UTF8Encoding]::new($true))
+          [IO.File]::WriteAllText("$PWD\tr.srt", "1`r`n00:00:01,000 --> 00:00:03,000`r`nBu gece geliyor musun?`r`n", [Text.UTF8Encoding]::new($true))
+          foreach ($code in @("ja", "tr")) {
+            & "$bin\tinyasrsub-cli.exe" install $code
+            if ($LASTEXITCODE -ne 0) { throw "install $code failed" }
+            & "$bin\tinyasrsub-cli.exe" translate "$code.srt" --src $code --out "dist\samples\$code.fa.srt"
+            if ($LASTEXITCODE -ne 0) { throw "translate $code failed" }
+            Get-Content -Encoding utf8 "dist\samples\$code.fa.srt"
+          }
+
+      - name: Timing on a 1000 cue file
+        shell: pwsh
+        run: |
+          $bin = "target\x86_64-pc-windows-msvc\release"
+          $env:TINYASRSUB_MODELS_DIR = "$PWD\empty-models"
+          $env:TINYASRSUB_PACKS_DIR = "$env:RUNNER_TEMP\packs-smoke"
+          python scripts/make-long-srt.py long.srt
+          $sw = [Diagnostics.Stopwatch]::StartNew()
+          $p = Start-Process -FilePath "$bin\tinyasrsub-cli.exe" -ArgumentList "translate long.srt --out dist\samples\long.fa.srt" -NoNewWindow -PassThru -RedirectStandardOutput timing.txt
+          $peak = 0
+          while (-not $p.HasExited) {
+            try { $p.Refresh(); if ($p.PeakWorkingSet64 -gt $peak) { $peak = $p.PeakWorkingSet64 } } catch {}
+            Start-Sleep -Milliseconds 200
+          }
+          $sw.Stop()
+          Get-Content timing.txt
+          "peak working set: {0:N1} MiB" -f ($peak / 1MB) | Tee-Object -Append timing.txt
+          "wall time: {0:N1} s" -f $sw.Elapsed.TotalSeconds | Tee-Object -Append timing.txt
+          "cores: $env:NUMBER_OF_PROCESSORS" | Tee-Object -Append timing.txt
+          Copy-Item timing.txt dist\timing.txt
+
+      - name: Install Inno Setup
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) { choco install innosetup -y --no-progress }
+
+      - name: Build installer
+        shell: pwsh
+        run: |
+          $version = (Select-String -Path Cargo.toml -Pattern '^version = "(.+)"').Matches[0].Groups[1].Value
+          Copy-Item "target\x86_64-pc-windows-msvc\release\tinyasrSub.exe" dist\tinyasrSub.exe
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" "/DAppVersion=$version" "/DSourceDir=..\dist" installer\tinyasrSub.iss
+          if ($LASTEXITCODE -ne 0) { throw "iscc failed" }
+          $setup = "dist\tinyasrSub-Setup-$version.exe"
+          $hash = (Get-FileHash $setup -Algorithm SHA256).Hash.ToLower()
+          "$hash  tinyasrSub-Setup-$version.exe" | Out-File -Encoding ascii "$setup.sha256"
+          Get-Content "$setup.sha256"
+          "installer size: {0:N1} MiB" -f ((Get-Item $setup).Length / 1MB) | Tee-Object -Append dist\timing.txt
+          "exe size: {0:N1} MiB" -f ((Get-Item dist\tinyasrSub.exe).Length / 1MB) | Tee-Object -Append dist\timing.txt
+          echo "SETUP=$setup" >> $env:GITHUB_ENV
+          echo "VERSION=$version" >> $env:GITHUB_ENV
+
+      - name: Silent install, launch and uninstall
+        shell: pwsh
+        run: |
+          $dir = "$env:RUNNER_TEMP\tinyasrSub-install"
+          $p = Start-Process -FilePath $env:SETUP -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /CURRENTUSER /DIR=`"$dir`"" -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "install failed $($p.ExitCode)" }
+          if (-not (Test-Path "$dir\tinyasrSub.exe")) { throw "exe not installed" }
+          "installed size: {0:N1} MiB" -f ((Get-ChildItem $dir -Recurse | Measure-Object Length -Sum).Sum / 1MB) | Tee-Object -Append dist\timing.txt
+          $sw = [Diagnostics.Stopwatch]::StartNew()
+          $app = Start-Process -FilePath "$dir\tinyasrSub.exe" -PassThru
+          Start-Sleep -Seconds 8
+          if ($app.HasExited) { throw "app exited early with $($app.ExitCode)" }
+          "app still running after 8 s" | Tee-Object -Append dist\timing.txt
+          Stop-Process -Id $app.Id -Force
+          $u = Start-Process -FilePath "$dir\unins000.exe" -ArgumentList "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART" -Wait -PassThru
+          Start-Sleep -Seconds 3
+          if (Test-Path "$dir\tinyasrSub.exe") { throw "uninstall left the exe" }
+          "uninstall ok" | Tee-Object -Append dist\timing.txt
+
+      - name: Screenshots
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          $exe = "dist\tinyasrSub.exe"
+          New-Item -ItemType Directory -Force -Path dist\screenshots | Out-Null
+          Add-Type @"
+          using System; using System.Runtime.InteropServices;
+          public class Win { [DllImport("user32.dll")] public static extern bool GetWindowRect(IntPtr h, out RECT r);
+          [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr h);
+          public struct RECT { public int Left, Top, Right, Bottom; } }
+          "@
+          function Shot($name, $screen) {
+            $env:TINYASRSUB_START_SCREEN = $screen
+            $env:TINYASRSUB_OPEN_FILE = "$PWD\tests\samples\sample_bom_crlf.srt"
+            $p = Start-Process -FilePath $exe -PassThru
+            Start-Sleep -Seconds 10
+            $p.Refresh()
+            $h = $p.MainWindowHandle
+            [Win]::SetForegroundWindow($h) | Out-Null
+            Start-Sleep -Seconds 1
+            $r = New-Object Win+RECT
+            [Win]::GetWindowRect($h, [ref]$r) | Out-Null
+            $w = $r.Right - $r.Left; $hh = $r.Bottom - $r.Top
+            if ($w -le 0) { $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds; $r.Left = 0; $r.Top = 0; $w = $b.Width; $hh = $b.Height }
+            $bmp = New-Object System.Drawing.Bitmap $w, $hh
+            $g = [System.Drawing.Graphics]::FromImage($bmp)
+            $g.CopyFromScreen($r.Left, $r.Top, 0, 0, $bmp.Size)
+            $bmp.Save("dist\screenshots\$name.png")
+            Stop-Process -Id $p.Id -Force
+          }
+          Shot "main" "main"
+          Shot "settings" "settings"
+
+      - name: Upload installer artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: tinyasrSub-Setup-${{ env.VERSION }}
+          path: |
+            ${{ env.SETUP }}
+            ${{ env.SETUP }}.sha256
+
+      - name: Upload test outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-report
+          path: |
+            dist/timing.txt
+            dist/samples/
+            dist/screenshots/
+
+      - name: Attach installer to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            ${{ env.SETUP }}
+            ${{ env.SETUP }}.sha256
+          body: |
+            tinyasrSub ${{ env.VERSION }} for Windows 10 and 11 x64.
+
+            The English to Persian model is inside the program, so the first translation needs no download.
+
+            This installer is not code signed. Windows SmartScreen may show a warning. Choose More info and then Run anyway.

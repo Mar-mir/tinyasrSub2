@@ -1,0 +1,1572 @@
+{
+  "commit": "7a5531ca12c0712394664dd7dc9f94d888c9a6c5",
+  "base_url": "https://raw.githubusercontent.com/dkaraush/tinytranslate/7a5531ca12c0712394664dd7dc9f94d888c9a6c5/models/",
+  "bundled": [
+    {
+      "file": "core.ttpack.gz",
+      "size": 25417297,
+      "sha256": "3c018c6c600e34404f85a8b31a82ffb93d2373e8672c84a063d5e667d8221d07"
+    },
+    {
+      "file": "en.ttpack.gz",
+      "size": 3379341,
+      "sha256": "86a555b72fd433fd9e113449ac5d7ba07de886238d8c4177b2783f7f8fbda34b"
+    },
+    {
+      "file": "en_in.ttpack.gz",
+      "size": 7045355,
+      "sha256": "3fa24794a4f2da8e5e7b62ca816a629f4e8b86a402beae0d3a28f9256f1761f7"
+    },
+    {
+      "file": "fa.ttpack.gz",
+      "size": 3387800,
+      "sha256": "4e54fa25064250fa130e72dd50092dc7fd685c1a941d633e08ba73c29dac1806"
+    },
+    {
+      "file": "fa_out.ttpack.gz",
+      "size": 7398815,
+      "sha256": "342e7459ba4874ecfcc1be6ae39996a9db6c68c2f37cde3c962f463d2a6dd28e"
+    }
+  ],
+  "languages": [
+    {
+      "code": "af",
+      "name_fa": "آفریکانس",
+      "name_native": "Afrikaans",
+      "name_en": "Afrikaans",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "af.ttpack.gz",
+          "size": 3378230,
+          "sha256": "1c50c538eddd7b4c65b4554a7021914dff49c637142275e00a3911eca68a3d5b"
+        },
+        {
+          "file": "af_in.ttpack.gz",
+          "size": 7003444,
+          "sha256": "40ee684b69312e636ed3ce9d5bdcdd01dfe4371833c9017ac1e3773be3280986"
+        }
+      ]
+    },
+    {
+      "code": "am",
+      "name_fa": "امهری",
+      "name_native": "አማርኛ",
+      "name_en": "Amharic",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "am.ttpack.gz",
+          "size": 3388488,
+          "sha256": "4758b0c39741501a1c7dacb9a59120328aeca32132e7bcd8c718934836cfc2a2"
+        },
+        {
+          "file": "am_in.ttpack.gz",
+          "size": 7004920,
+          "sha256": "d45f91f8e6c15731ab5a89c11b9ef515556937533862a8e9bd56bce5a5abdc8f"
+        }
+      ]
+    },
+    {
+      "code": "ar",
+      "name_fa": "عربی",
+      "name_native": "العربية",
+      "name_en": "Arabic",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ar.ttpack.gz",
+          "size": 3380796,
+          "sha256": "cc9a611be7574da3d8ea77ca47356e18e5be64ace3e485109c7b9d350c00bf50"
+        },
+        {
+          "file": "ar_in.ttpack.gz",
+          "size": 7006533,
+          "sha256": "b89ac1b625ec7430fa3131a6201799781b54f1763f7038e4132795b7c339b0d9"
+        }
+      ]
+    },
+    {
+      "code": "as",
+      "name_fa": "آسامی",
+      "name_native": "অসমীয়া",
+      "name_en": "Assamese",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "as.ttpack.gz",
+          "size": 3391238,
+          "sha256": "7da90deea06fe5b78350e9b0ffc7ffd50a769565c17b4fa63ccd5b5fc5656564"
+        },
+        {
+          "file": "as_in.ttpack.gz",
+          "size": 6992767,
+          "sha256": "1b79f38c1d9dd6105ea7ec0ba3402451828b472dc9a9427a4954e20128aa3bd4"
+        }
+      ]
+    },
+    {
+      "code": "az",
+      "name_fa": "آذربایجانی",
+      "name_native": "Azərbaycan",
+      "name_en": "Azerbaijani",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "az.ttpack.gz",
+          "size": 3396273,
+          "sha256": "400d1ef90cdc623fa989a5a81300ecc830772e0e5fd283988df0271720e95354"
+        },
+        {
+          "file": "az_in.ttpack.gz",
+          "size": 7009167,
+          "sha256": "561a0b9bd42479a452adb69fabac2b7967d6ccba9d175944265a4c00a0e6700b"
+        }
+      ]
+    },
+    {
+      "code": "ba",
+      "name_fa": "باشقیری",
+      "name_native": "Башҡорт",
+      "name_en": "Bashkir",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ba.ttpack.gz",
+          "size": 3404025,
+          "sha256": "ab005f8663124d90972b4a7db58674a55fb0b3cc7e66db2680a410ad2fb2d3e7"
+        },
+        {
+          "file": "ba_in.ttpack.gz",
+          "size": 6998651,
+          "sha256": "0eaf483952507d9533269fe121c4b6b6b58a714156112930e6837a6c4fcde3f3"
+        }
+      ]
+    },
+    {
+      "code": "be",
+      "name_fa": "بلاروسی",
+      "name_native": "Беларуская",
+      "name_en": "Belarusian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "be.ttpack.gz",
+          "size": 3406675,
+          "sha256": "40205a7bd3dfda0dc465d2e8883511f086be54678ede862d0f801095a6c0c670"
+        },
+        {
+          "file": "be_in.ttpack.gz",
+          "size": 7012569,
+          "sha256": "4df7a4d19500bb6c18b8dd595888fc0113bb8d177865fec8a36974386139aeb6"
+        }
+      ]
+    },
+    {
+      "code": "bg",
+      "name_fa": "بلغاری",
+      "name_native": "Български",
+      "name_en": "Bulgarian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "bg.ttpack.gz",
+          "size": 3399875,
+          "sha256": "467aea97c582e6f32a8dcbd4adaef519fb67eab1ea4289e26d10095a04b4985a"
+        },
+        {
+          "file": "bg_in.ttpack.gz",
+          "size": 7016825,
+          "sha256": "acc4b5c47ee2b31615354474b07995e04a646659f1d76ce8c379d9623bb3aacd"
+        }
+      ]
+    },
+    {
+      "code": "bn",
+      "name_fa": "بنگالی",
+      "name_native": "বাংলা",
+      "name_en": "Bengali",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "bn.ttpack.gz",
+          "size": 3404511,
+          "sha256": "9a2ab8b8b098c437137695c212310b174f2e0b12503e8434d9654b40789f6fd3"
+        },
+        {
+          "file": "bn_in.ttpack.gz",
+          "size": 7002511,
+          "sha256": "fbdc73ad1d0bc8ef418fbf0f6adcbb151004c21e2bb39b541bca48c1e1c72d00"
+        }
+      ]
+    },
+    {
+      "code": "bs",
+      "name_fa": "بوسنیایی",
+      "name_native": "Bosanski",
+      "name_en": "Bosnian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "bs.ttpack.gz",
+          "size": 3387367,
+          "sha256": "165de2d47c04a54f33f694538926e19e04f37b0a6faaf129a378b60fc6c55bbb"
+        },
+        {
+          "file": "bs_in.ttpack.gz",
+          "size": 7009348,
+          "sha256": "8e8a821a35917a56a87cea59b4b5c10fa88a4ec8cac5c2c3e3fcf272b556fa0f"
+        }
+      ]
+    },
+    {
+      "code": "ca",
+      "name_fa": "کاتالان",
+      "name_native": "Català",
+      "name_en": "Catalan",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ca.ttpack.gz",
+          "size": 3379207,
+          "sha256": "287e03a5e920c326419c2357aecd08d9a9e59bc0080e4f597f6985dd9c5c1647"
+        },
+        {
+          "file": "ca_in.ttpack.gz",
+          "size": 7015160,
+          "sha256": "fbaecd83a18c0d1d6c02f5c612608d3aa04583ba746bcec339d9e3d0961a9fa2"
+        }
+      ]
+    },
+    {
+      "code": "cs",
+      "name_fa": "چکی",
+      "name_native": "Čeština",
+      "name_en": "Czech",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "cs.ttpack.gz",
+          "size": 3387294,
+          "sha256": "bcd72682fa74ff3623d0331082a8ffd410b4f3bcc6311bf99c54aa4ef36d802d"
+        },
+        {
+          "file": "cs_in.ttpack.gz",
+          "size": 7015393,
+          "sha256": "21e090e326992b98cd0e0f724da715da2cf4e3b7361b104c1bed3ec6f3f07f54"
+        }
+      ]
+    },
+    {
+      "code": "cy",
+      "name_fa": "ولزی",
+      "name_native": "Cymraeg",
+      "name_en": "Welsh",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "cy.ttpack.gz",
+          "size": 3378920,
+          "sha256": "b4c0eb832beef3cca41f200097d1924b78a56cf058801cfff5da26cb226de219"
+        },
+        {
+          "file": "cy_in.ttpack.gz",
+          "size": 6991859,
+          "sha256": "365905adbc968553cc255d356671857096557496c3752000b181f8adb2fa1375"
+        }
+      ]
+    },
+    {
+      "code": "da",
+      "name_fa": "دانمارکی",
+      "name_native": "Dansk",
+      "name_en": "Danish",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "da.ttpack.gz",
+          "size": 3382438,
+          "sha256": "0f1bb9b0743de5274a4189578d3c1e112eb4df74fc8a68b137ad550f033f5c39"
+        },
+        {
+          "file": "da_in.ttpack.gz",
+          "size": 7010287,
+          "sha256": "b6f80fc607b5b578665c3119bd0e8f1be8ad934aa08409e53d2fa1ef88e29466"
+        }
+      ]
+    },
+    {
+      "code": "de",
+      "name_fa": "آلمانی",
+      "name_native": "Deutsch",
+      "name_en": "German",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "de.ttpack.gz",
+          "size": 3385888,
+          "sha256": "68eef2d582ccda8de1e628a70341afa9b4f3164cdb4e9a030777db12d2acc314"
+        },
+        {
+          "file": "de_in.ttpack.gz",
+          "size": 7011897,
+          "sha256": "4f48f06a4c7837744f7138bdf11f5dba9421872f9c4db6f3e2fd5182250aa809"
+        }
+      ]
+    },
+    {
+      "code": "el",
+      "name_fa": "یونانی",
+      "name_native": "Ελληνικά",
+      "name_en": "Greek",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "el.ttpack.gz",
+          "size": 3399769,
+          "sha256": "afab1422ae925dc341cd7aba26d6d59d418ad3fb642897eb7e32850c6231e60f"
+        },
+        {
+          "file": "el_in.ttpack.gz",
+          "size": 7019115,
+          "sha256": "a2bba6b0cf6e8f903b8a7665c38232a59976c0fbad6853e249006b8f1f3b6ceb"
+        }
+      ]
+    },
+    {
+      "code": "en",
+      "name_fa": "انگلیسی",
+      "name_native": "English",
+      "name_en": "English",
+      "bundled": true,
+      "packs": [
+        {
+          "file": "en.ttpack.gz",
+          "size": 3379341,
+          "sha256": "86a555b72fd433fd9e113449ac5d7ba07de886238d8c4177b2783f7f8fbda34b"
+        },
+        {
+          "file": "en_in.ttpack.gz",
+          "size": 7045355,
+          "sha256": "3fa24794a4f2da8e5e7b62ca816a629f4e8b86a402beae0d3a28f9256f1761f7"
+        }
+      ]
+    },
+    {
+      "code": "es",
+      "name_fa": "اسپانیایی",
+      "name_native": "Español",
+      "name_en": "Spanish",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "es.ttpack.gz",
+          "size": 3374850,
+          "sha256": "f70a1fdab9269e613a24d3497c784671155c555f718b6a57206e2c78bdbd78d1"
+        },
+        {
+          "file": "es_in.ttpack.gz",
+          "size": 7002879,
+          "sha256": "fc67ac6ea9dcd2037421dc1cbf829be44cce06edd73c5900c8cbbfbc026b2687"
+        }
+      ]
+    },
+    {
+      "code": "et",
+      "name_fa": "استونیایی",
+      "name_native": "Eesti",
+      "name_en": "Estonian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "et.ttpack.gz",
+          "size": 3384703,
+          "sha256": "7fb2235740e1cb35eba22308d46aca6cceae69322c6d0d4f382ccbbaf3e59f14"
+        },
+        {
+          "file": "et_in.ttpack.gz",
+          "size": 7004381,
+          "sha256": "991058982800ea834419dda230ce8b91f125e6dd9d015c8ec94405727586d9ae"
+        }
+      ]
+    },
+    {
+      "code": "fi",
+      "name_fa": "فنلاندی",
+      "name_native": "Suomi",
+      "name_en": "Finnish",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "fi.ttpack.gz",
+          "size": 3385707,
+          "sha256": "0aa6af4b1b408a2292d6a99c27b9a8a74c158537d9ccc9ca4b1f7cb0f9e653b2"
+        },
+        {
+          "file": "fi_in.ttpack.gz",
+          "size": 7011030,
+          "sha256": "cab8820cfcbf34858a16458039a0bd4167b7901625703b7f8b479dbd9fa728a2"
+        }
+      ]
+    },
+    {
+      "code": "fr",
+      "name_fa": "فرانسوی",
+      "name_native": "Français",
+      "name_en": "French",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "fr.ttpack.gz",
+          "size": 3375121,
+          "sha256": "d6d61bb1ebdac4e68388a63154cd3b838e0a003a595183e75dfc4760f6fbd66b"
+        },
+        {
+          "file": "fr_in.ttpack.gz",
+          "size": 7010033,
+          "sha256": "df9a2333679ee259b55b17a6c3b870a6b2cebd1f1cec92476ec0bfb3e7c5ade8"
+        }
+      ]
+    },
+    {
+      "code": "gl",
+      "name_fa": "گالیسی",
+      "name_native": "Galego",
+      "name_en": "Galician",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "gl.ttpack.gz",
+          "size": 3377528,
+          "sha256": "710f0caa9f5c2f6411806500f5cf38d23f6b84f8d6848e31ecfcdfac2c78aca6"
+        },
+        {
+          "file": "gl_in.ttpack.gz",
+          "size": 7003343,
+          "sha256": "5dc3485e237370b51ea71dbeb5ac9533051428dff4b61ed635dd7e26c5598ec9"
+        }
+      ]
+    },
+    {
+      "code": "gu",
+      "name_fa": "گجراتی",
+      "name_native": "ગુજરાતી",
+      "name_en": "Gujarati",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "gu.ttpack.gz",
+          "size": 3392050,
+          "sha256": "7954e673819410d1c440ef72ec0b398b5cb2056c65b8beb13a5f7af7811c3e98"
+        },
+        {
+          "file": "gu_in.ttpack.gz",
+          "size": 6988932,
+          "sha256": "da725b8fb94f6defdafa6e13e7f7db656ea1e29e3d5f4607c0ec7428948c50b3"
+        }
+      ]
+    },
+    {
+      "code": "he",
+      "name_fa": "عبری",
+      "name_native": "עברית",
+      "name_en": "Hebrew",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "he.ttpack.gz",
+          "size": 3377565,
+          "sha256": "d9f054b5deaf16aa1f39e1c713f94ca84794f1421de36e8cc99bf9012ef95497"
+        },
+        {
+          "file": "he_in.ttpack.gz",
+          "size": 7016354,
+          "sha256": "dd509728cfadfd89ed341aa63e60b145374b7b95bbb19817c4ee226013be93f5"
+        }
+      ]
+    },
+    {
+      "code": "hi",
+      "name_fa": "هندی",
+      "name_native": "हिन्दी",
+      "name_en": "Hindi",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "hi.ttpack.gz",
+          "size": 3403029,
+          "sha256": "361eda6c85e461f1bfb92988467b4af79526c21c15b31f29b456bb4264abce38"
+        },
+        {
+          "file": "hi_in.ttpack.gz",
+          "size": 7006245,
+          "sha256": "82d1c8ff3802810100791722f37ef6d68ddb6c43486bc7a9a8928ecb3aa76ffa"
+        }
+      ]
+    },
+    {
+      "code": "hr",
+      "name_fa": "کرواتی",
+      "name_native": "Hrvatski",
+      "name_en": "Croatian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "hr.ttpack.gz",
+          "size": 3382127,
+          "sha256": "c90c193ac21f422d76549a1bd2a8c4a538634e2f06b44df1c44c0c6edf7a175a"
+        },
+        {
+          "file": "hr_in.ttpack.gz",
+          "size": 7006960,
+          "sha256": "25ea64299fcfe7e976dfc3eba371ee18021cb3a6f189664069c5fac6fc4da07c"
+        }
+      ]
+    },
+    {
+      "code": "hu",
+      "name_fa": "مجاری",
+      "name_native": "Magyar",
+      "name_en": "Hungarian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "hu.ttpack.gz",
+          "size": 3393430,
+          "sha256": "67f9396399992d794bb2bdc08bf49fd715a9c62c780536067b3c6a145fa95112"
+        },
+        {
+          "file": "hu_in.ttpack.gz",
+          "size": 7015104,
+          "sha256": "f6a22586b6f74a925be8de517162f7f64506940dab5a602761e65bb96994ad3b"
+        }
+      ]
+    },
+    {
+      "code": "hy",
+      "name_fa": "ارمنی",
+      "name_native": "Հայերեն",
+      "name_en": "Armenian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "hy.ttpack.gz",
+          "size": 3405815,
+          "sha256": "b54b58dfc1e55602e7f830d53c94113f31e459f5a900a44b95239de515f64a06"
+        },
+        {
+          "file": "hy_in.ttpack.gz",
+          "size": 6992563,
+          "sha256": "e7c75a35d5c60f5a46d2b5ee40d505d941ef97078fb41076be539817f8c8a7c7"
+        }
+      ]
+    },
+    {
+      "code": "id",
+      "name_fa": "اندونزیایی",
+      "name_native": "Bahasa Indonesia",
+      "name_en": "Indonesian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "id.ttpack.gz",
+          "size": 3374128,
+          "sha256": "2d71a8b006829ccfc8bd283b66ad8e9d395fd5c85f890c7533a7b8eed4babcff"
+        },
+        {
+          "file": "id_in.ttpack.gz",
+          "size": 7006154,
+          "sha256": "f5f5d558425ef2c9cfc54eaf6f88aa68c9ecda9facc79f0fe5d1bc58cc96c8f4"
+        }
+      ]
+    },
+    {
+      "code": "is",
+      "name_fa": "ایسلندی",
+      "name_native": "Íslenska",
+      "name_en": "Icelandic",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "is.ttpack.gz",
+          "size": 3386910,
+          "sha256": "18da7ec66d0225f896c73ec37f58a57190805a666ba5f0375f9bfffe1e613c38"
+        },
+        {
+          "file": "is_in.ttpack.gz",
+          "size": 7007167,
+          "sha256": "938e134d6ed812f865dace487fae4b8cb634f1c656312c489ec09bfe68c994bb"
+        }
+      ]
+    },
+    {
+      "code": "it",
+      "name_fa": "ایتالیایی",
+      "name_native": "Italiano",
+      "name_en": "Italian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "it.ttpack.gz",
+          "size": 3382260,
+          "sha256": "728eeae1267a79d2ac5392bbd7e77035fd24f529a19302437304709011473caf"
+        },
+        {
+          "file": "it_in.ttpack.gz",
+          "size": 7019381,
+          "sha256": "7159010f4f5ecaf968c3b5a3fe676ac08aac3d2fa24764cbc1ceaea129625e0d"
+        }
+      ]
+    },
+    {
+      "code": "ja",
+      "name_fa": "ژاپنی",
+      "name_native": "日本語",
+      "name_en": "Japanese",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ja.ttpack.gz",
+          "size": 3390188,
+          "sha256": "1ff367141e9bea9ec113537f80625050cc4c384ec892ed69eb4ab0acad2b2f35"
+        },
+        {
+          "file": "ja_in.ttpack.gz",
+          "size": 7017503,
+          "sha256": "bf8ad22c849a9dba140421783f6432d2a3ba9414dac5ab67e39d74d58d2e8509"
+        }
+      ]
+    },
+    {
+      "code": "jv",
+      "name_fa": "جاوه‌ای",
+      "name_native": "Basa Jawa",
+      "name_en": "Javanese",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "jv.ttpack.gz",
+          "size": 3369059,
+          "sha256": "eecc1656dbaced7eb580083beb1207ca941224e8579833f9c702feaa16d7fc35"
+        },
+        {
+          "file": "jv_in.ttpack.gz",
+          "size": 6999443,
+          "sha256": "63e596f40c403e27ed871789d9984d80efecef8c7ba40756ccaba0f4e8f9dcf7"
+        }
+      ]
+    },
+    {
+      "code": "ka",
+      "name_fa": "گرجی",
+      "name_native": "ქართული",
+      "name_en": "Georgian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ka.ttpack.gz",
+          "size": 3402812,
+          "sha256": "1959d48eb6a84c37f7966c692a84d533f071c84123e8515475f163be83b08199"
+        },
+        {
+          "file": "ka_in.ttpack.gz",
+          "size": 6993384,
+          "sha256": "6bb607a8f5d789587015068a94fbd0cf6fcd41d222f04ebed23e8cbddc6719d7"
+        }
+      ]
+    },
+    {
+      "code": "kk",
+      "name_fa": "قزاقی",
+      "name_native": "Қазақ",
+      "name_en": "Kazakh",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "kk.ttpack.gz",
+          "size": 3404135,
+          "sha256": "2c8a77debb7805aa25e3acc3d6f0f7c79eefebf4f75d06fa05f1fa65c04b937f"
+        },
+        {
+          "file": "kk_in.ttpack.gz",
+          "size": 7006090,
+          "sha256": "5231b97efb1a2a9ee7160cd18b3d2547b507648f49df77ae74c1669a6360a1e4"
+        }
+      ]
+    },
+    {
+      "code": "km",
+      "name_fa": "خمری",
+      "name_native": "ខ្មែរ",
+      "name_en": "Khmer",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "km.ttpack.gz",
+          "size": 3419899,
+          "sha256": "6b6fead6c2a50d4382cf690dc6b9d554235d2989cf7e5c59961c8a64edacec58"
+        },
+        {
+          "file": "km_in.ttpack.gz",
+          "size": 7005980,
+          "sha256": "a6f7e060c5837e4647ba43ac07df16045efdfe8b61cf487c832a81b965f398b0"
+        }
+      ]
+    },
+    {
+      "code": "kn",
+      "name_fa": "کانارا",
+      "name_native": "ಕನ್ನಡ",
+      "name_en": "Kannada",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "kn.ttpack.gz",
+          "size": 3396591,
+          "sha256": "3c6b25c660112ec576f6a416615cf0e50148f55df70d4dfc55852eb35c089482"
+        },
+        {
+          "file": "kn_in.ttpack.gz",
+          "size": 6993443,
+          "sha256": "23e9f6ca214d6912926695363580dfdc84d1926255121b657af542d1f8499cee"
+        }
+      ]
+    },
+    {
+      "code": "ko",
+      "name_fa": "کره‌ای",
+      "name_native": "한국어",
+      "name_en": "Korean",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ko.ttpack.gz",
+          "size": 3385690,
+          "sha256": "b98e4ece7a44846edf5d50cae860072dded40af95c4bddc248e41d298cb68755"
+        },
+        {
+          "file": "ko_in.ttpack.gz",
+          "size": 6992363,
+          "sha256": "7ebd1284df8b400b398f9a43e16c989350bac0892f358e0d941761e69d4e3c83"
+        }
+      ]
+    },
+    {
+      "code": "ku",
+      "name_fa": "کردی",
+      "name_native": "Kurdî",
+      "name_en": "Kurdish",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ku.ttpack.gz",
+          "size": 3394550,
+          "sha256": "04541d3caf0c99097fb85046f16fc621d1976f87ad975f2fe85398633cf56d41"
+        },
+        {
+          "file": "ku_in.ttpack.gz",
+          "size": 6996873,
+          "sha256": "21aa0d16a11196ea65a7d561d3154b2f0a2b08f798a114e947a07ecca18e8ea3"
+        }
+      ]
+    },
+    {
+      "code": "ky",
+      "name_fa": "قرقیزی",
+      "name_native": "Кыргызча",
+      "name_en": "Kyrgyz",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ky.ttpack.gz",
+          "size": 3408270,
+          "sha256": "f3c99b353d9e3fe4ce14201fc0488f0e3ec96a4dc6e6fcd9aff9d9154c834524"
+        },
+        {
+          "file": "ky_in.ttpack.gz",
+          "size": 7010168,
+          "sha256": "e679fc443fd058161532c1fb960f38b93ba23a5ae8fb205f85cf4cc67081bb67"
+        }
+      ]
+    },
+    {
+      "code": "lo",
+      "name_fa": "لائوسی",
+      "name_native": "ລາວ",
+      "name_en": "Lao",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "lo.ttpack.gz",
+          "size": 3415249,
+          "sha256": "5ce58c010a99e1c4111cefa0638c3608a1cd6ebfd6b4a63bd57ea34caf4b2f90"
+        },
+        {
+          "file": "lo_in.ttpack.gz",
+          "size": 6996360,
+          "sha256": "1ac8e4458e39eb04dc34b09dd0fc663fbb6864364dfe268f1deceb865aa6aac3"
+        }
+      ]
+    },
+    {
+      "code": "lt",
+      "name_fa": "لیتوانیایی",
+      "name_native": "Lietuvių",
+      "name_en": "Lithuanian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "lt.ttpack.gz",
+          "size": 3385021,
+          "sha256": "d78380a63bc7a7021f13070595cd0ab19f4ef15c959d9314ec9ab16a543f56f3"
+        },
+        {
+          "file": "lt_in.ttpack.gz",
+          "size": 7009186,
+          "sha256": "ba958f01daaf74cb51309caf6f3b17be85a442cf6b52312d687de26f5243b7c6"
+        }
+      ]
+    },
+    {
+      "code": "lv",
+      "name_fa": "لتونیایی",
+      "name_native": "Latviešu",
+      "name_en": "Latvian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "lv.ttpack.gz",
+          "size": 3386453,
+          "sha256": "f3c1d73c82b9cc93c0965d98eae778f557ef6b32189745746baf238c6061d4bd"
+        },
+        {
+          "file": "lv_in.ttpack.gz",
+          "size": 6991830,
+          "sha256": "a67746fdaa3980eedbbab3db898edfe23400c447488a0a4986bc080a0e9d151c"
+        }
+      ]
+    },
+    {
+      "code": "mk",
+      "name_fa": "مقدونی",
+      "name_native": "Македонски",
+      "name_en": "Macedonian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "mk.ttpack.gz",
+          "size": 3401900,
+          "sha256": "f1853d02f6e558682a6dd760b0ea05f192a6d5ae6f681bef5d2de371eb1aa9ed"
+        },
+        {
+          "file": "mk_in.ttpack.gz",
+          "size": 7001455,
+          "sha256": "f65be2dcb8070a933a580dde4da7f6b62c21a319d1649e68eafff9fe0e0b2878"
+        }
+      ]
+    },
+    {
+      "code": "ml",
+      "name_fa": "مالایالم",
+      "name_native": "മലയാളം",
+      "name_en": "Malayalam",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ml.ttpack.gz",
+          "size": 3395453,
+          "sha256": "a6486caec9f3c8db177854dccd94d99d00a8ae27686fdfa9f06d91e811c5baed"
+        },
+        {
+          "file": "ml_in.ttpack.gz",
+          "size": 6999399,
+          "sha256": "cea9c4be6eadaaa34c8060a5bd20ac07532d85737ea7fb3c6ced9408fce8da6b"
+        }
+      ]
+    },
+    {
+      "code": "mn",
+      "name_fa": "مغولی",
+      "name_native": "Монгол",
+      "name_en": "Mongolian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "mn.ttpack.gz",
+          "size": 3391663,
+          "sha256": "35208542bb625d1afd37b044dfacbba2ef350760cd0c7f34dd1720b3e820e534"
+        },
+        {
+          "file": "mn_in.ttpack.gz",
+          "size": 6980201,
+          "sha256": "ba70f083bb788e69720608815f56e0e907b9921e2c23b84f22beb63f3685789a"
+        }
+      ]
+    },
+    {
+      "code": "mr",
+      "name_fa": "مراتی",
+      "name_native": "मराठी",
+      "name_en": "Marathi",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "mr.ttpack.gz",
+          "size": 3401585,
+          "sha256": "6bc009d32213874055cba2c3f89dcc1d142a67c187bc23382b9b1ff8cc9fcbc5"
+        },
+        {
+          "file": "mr_in.ttpack.gz",
+          "size": 6991631,
+          "sha256": "f8baca72e96e7124f22ed50bd9b6a6b79c9acd32e1450e6a19ecf4fdb5f1bf8a"
+        }
+      ]
+    },
+    {
+      "code": "ms",
+      "name_fa": "مالایی",
+      "name_native": "Bahasa Melayu",
+      "name_en": "Malay",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ms.ttpack.gz",
+          "size": 3374283,
+          "sha256": "9541d55f7658d96472cea286c2d48a89bc5796bc1190d5980b1882096ce13d12"
+        },
+        {
+          "file": "ms_in.ttpack.gz",
+          "size": 7012281,
+          "sha256": "e418b3f2e3ee0f664a166ad17d50186fef133b5955245a4dcc08ecbc18085338"
+        }
+      ]
+    },
+    {
+      "code": "mt",
+      "name_fa": "مالتی",
+      "name_native": "Malti",
+      "name_en": "Maltese",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "mt.ttpack.gz",
+          "size": 3383308,
+          "sha256": "1feeaa43ad2ed620d85095d69194e93adfd3952b892ee58efd3aacf4e277e547"
+        },
+        {
+          "file": "mt_in.ttpack.gz",
+          "size": 7009613,
+          "sha256": "e0078a17a64397c85657bf087089e3472adb3ed0d46dd3b7ae2af69b6e055358"
+        }
+      ]
+    },
+    {
+      "code": "my",
+      "name_fa": "برمه‌ای",
+      "name_native": "မြန်မာ",
+      "name_en": "Burmese",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "my.ttpack.gz",
+          "size": 3334082,
+          "sha256": "6ee24e0dbe1b5a52d501b4bd3a853191c553a3d6df928cc2c2bf19576930bc5c"
+        },
+        {
+          "file": "my_in.ttpack.gz",
+          "size": 7013414,
+          "sha256": "21ef5c2ae0cdf37dea59c3486e75160d4fe24447f144f567c736240d271f99d0"
+        }
+      ]
+    },
+    {
+      "code": "ne",
+      "name_fa": "نپالی",
+      "name_native": "नेपाली",
+      "name_en": "Nepali",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ne.ttpack.gz",
+          "size": 3403907,
+          "sha256": "abff2c19d9eefb166f5162d0845adb97cd84a492723d9bad5e737495a766ad49"
+        },
+        {
+          "file": "ne_in.ttpack.gz",
+          "size": 6997796,
+          "sha256": "338f953470136c1ed87c6dbc782e3155023cb17e62ab7e1bd1d238a6d112b8f8"
+        }
+      ]
+    },
+    {
+      "code": "nl",
+      "name_fa": "هلندی",
+      "name_native": "Nederlands",
+      "name_en": "Dutch",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "nl.ttpack.gz",
+          "size": 3381864,
+          "sha256": "11e4bd63b1479ddb392a3aad91561725d3bfda65dbd3124fe07233c5c98364ac"
+        },
+        {
+          "file": "nl_in.ttpack.gz",
+          "size": 7014683,
+          "sha256": "ec22abd25caf308425b7732896624cb06d701266eec8790d632933f076f610a3"
+        }
+      ]
+    },
+    {
+      "code": "no",
+      "name_fa": "نروژی",
+      "name_native": "Norsk",
+      "name_en": "Norwegian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "no.ttpack.gz",
+          "size": 3380034,
+          "sha256": "c7aed085c24e3a5ae9c60f9e73e53fbf3460a23ff12be46cd4ad0d96a7ae5fe8"
+        },
+        {
+          "file": "no_in.ttpack.gz",
+          "size": 7010545,
+          "sha256": "ce62448e58b793445ddfb01dd860e4e129cd952e6d58cb31df1697c4b81d2313"
+        }
+      ]
+    },
+    {
+      "code": "or",
+      "name_fa": "اوریا",
+      "name_native": "ଓଡ଼ିଆ",
+      "name_en": "Odia",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "or.ttpack.gz",
+          "size": 3410192,
+          "sha256": "b1fe095dd5b87a3c235c0080e0028ce6a9c89747f8df8ccb7481c639a319b838"
+        },
+        {
+          "file": "or_in.ttpack.gz",
+          "size": 6990995,
+          "sha256": "8ab580095fd633dac22b685224be91307a3d460874543bf48e893c465cd5e213"
+        }
+      ]
+    },
+    {
+      "code": "pa",
+      "name_fa": "پنجابی",
+      "name_native": "ਪੰਜਾਬੀ",
+      "name_en": "Punjabi",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "pa.ttpack.gz",
+          "size": 3388779,
+          "sha256": "42c643c5b644c12dc0ba22bd50f1e091d17e01de342e598384adf79d2f89f80a"
+        },
+        {
+          "file": "pa_in.ttpack.gz",
+          "size": 6986550,
+          "sha256": "1e405e884e2fd78812b723c97bb49ab87807940954a396565206892792045ed2"
+        }
+      ]
+    },
+    {
+      "code": "pl",
+      "name_fa": "لهستانی",
+      "name_native": "Polski",
+      "name_en": "Polish",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "pl.ttpack.gz",
+          "size": 3386460,
+          "sha256": "3ccffe189d7455fd5668598f04297dfdc4cb97b8245a14164cac5bec14d2f870"
+        },
+        {
+          "file": "pl_in.ttpack.gz",
+          "size": 7015779,
+          "sha256": "e82fc8ad2cbb94d491008fc929cc700ec44c20b5f3ea44628f7fd93d974a47af"
+        }
+      ]
+    },
+    {
+      "code": "ps",
+      "name_fa": "پشتو",
+      "name_native": "پښتو",
+      "name_en": "Pashto",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ps.ttpack.gz",
+          "size": 3389734,
+          "sha256": "2e36d95f610cfc1757089955c17302d8e32c35dadb76e51c6f138a756cf1c356"
+        },
+        {
+          "file": "ps_in.ttpack.gz",
+          "size": 7001597,
+          "sha256": "ac932c0351449ad8ec78360dc376598e23d51bacd48e0b582003a40c4a18708b"
+        }
+      ]
+    },
+    {
+      "code": "pt",
+      "name_fa": "پرتغالی",
+      "name_native": "Português",
+      "name_en": "Portuguese",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "pt.ttpack.gz",
+          "size": 3380506,
+          "sha256": "ad5524f92d88f98a86a1dc075e95ee1436fee374484844f53730fc1e04922235"
+        },
+        {
+          "file": "pt_in.ttpack.gz",
+          "size": 7018898,
+          "sha256": "549e5cbaee710663cd58c119be3418f218cd1cc7683a198038b124779f4a92df"
+        }
+      ]
+    },
+    {
+      "code": "ro",
+      "name_fa": "رومانیایی",
+      "name_native": "Română",
+      "name_en": "Romanian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ro.ttpack.gz",
+          "size": 3383101,
+          "sha256": "d5b9337b6c9b0ef012f92248419a062b478b798956a00472713a03f7bc79deae"
+        },
+        {
+          "file": "ro_in.ttpack.gz",
+          "size": 7017321,
+          "sha256": "268664dcace209706d0b16633ce16afddaa0c6be4984e8d8306d4e068edf9fd4"
+        }
+      ]
+    },
+    {
+      "code": "ru",
+      "name_fa": "روسی",
+      "name_native": "Русский",
+      "name_en": "Russian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ru.ttpack.gz",
+          "size": 3397292,
+          "sha256": "b4041eddecad60c93b49ed906a7a3864a6c6d42451f3082aa15a4e2a1e8d3ed9"
+        },
+        {
+          "file": "ru_in.ttpack.gz",
+          "size": 7020295,
+          "sha256": "7de9485f525ab82d7eb09cd00492aa8705fa763337df9c064e31ffeb4a0ea332"
+        }
+      ]
+    },
+    {
+      "code": "si",
+      "name_fa": "سینهالی",
+      "name_native": "සිංහල",
+      "name_en": "Sinhala",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "si.ttpack.gz",
+          "size": 3400159,
+          "sha256": "54b5cb919ea8da564a5f5580b95ce9ca832065c410b64f18618ef19e238e09f4"
+        },
+        {
+          "file": "si_in.ttpack.gz",
+          "size": 6970604,
+          "sha256": "add8420f67f243ae1026dafeb188e165efc0a237e9ec1c8c7f31522c151bc859"
+        }
+      ]
+    },
+    {
+      "code": "sk",
+      "name_fa": "اسلواکی",
+      "name_native": "Slovenčina",
+      "name_en": "Slovak",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "sk.ttpack.gz",
+          "size": 3385979,
+          "sha256": "975473fc544e421830eb13fe68bad88db7a61f7dd6763515062ecd766e9888e5"
+        },
+        {
+          "file": "sk_in.ttpack.gz",
+          "size": 7013771,
+          "sha256": "6f71261f048623c7c859f2f47a854b14f5e2a25e8bbbfb0bcfda5f4cef1bbc6e"
+        }
+      ]
+    },
+    {
+      "code": "sl",
+      "name_fa": "اسلوونیایی",
+      "name_native": "Slovenščina",
+      "name_en": "Slovenian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "sl.ttpack.gz",
+          "size": 3380524,
+          "sha256": "696b6770e3502f198fd046bd71e86444bc8da1634dd6678521b129aac32c02be"
+        },
+        {
+          "file": "sl_in.ttpack.gz",
+          "size": 7000951,
+          "sha256": "cd67d7ab356c113384fe8634cd6208f856d05b449c84b60869ad837e4a8a28a3"
+        }
+      ]
+    },
+    {
+      "code": "so",
+      "name_fa": "سومالیایی",
+      "name_native": "Soomaali",
+      "name_en": "Somali",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "so.ttpack.gz",
+          "size": 3379146,
+          "sha256": "145b0535b46587c0f192504c904fe436cb46a0039090ecb1859cac0d5f7ee8c8"
+        },
+        {
+          "file": "so_in.ttpack.gz",
+          "size": 6988760,
+          "sha256": "d68ae80e7d01545217fbd60e46e307ba2b87eb485212ab0a682ea849afb377e3"
+        }
+      ]
+    },
+    {
+      "code": "sq",
+      "name_fa": "آلبانیایی",
+      "name_native": "Shqip",
+      "name_en": "Albanian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "sq.ttpack.gz",
+          "size": 3382852,
+          "sha256": "b14b1b50d7defb2dcb19e3ce7c69639ce68f80dc38f8ec0d21ef8757ae7c4bc4"
+        },
+        {
+          "file": "sq_in.ttpack.gz",
+          "size": 7005426,
+          "sha256": "6e4cb987c945f367ba01fce663a78e6826e0583ee1265f56ae669ba52361e482"
+        }
+      ]
+    },
+    {
+      "code": "sr",
+      "name_fa": "صربی",
+      "name_native": "Српски",
+      "name_en": "Serbian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "sr.ttpack.gz",
+          "size": 3392950,
+          "sha256": "84699322230851d4f709873b5ae1dfb752b8513f80d4ef84b745ca871fae7ad5"
+        },
+        {
+          "file": "sr_in.ttpack.gz",
+          "size": 7018944,
+          "sha256": "095d75bdea45981005ca43f9ba65ebb035723e1538e9b657592a0b75d3de8c27"
+        }
+      ]
+    },
+    {
+      "code": "sv",
+      "name_fa": "سوئدی",
+      "name_native": "Svenska",
+      "name_en": "Swedish",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "sv.ttpack.gz",
+          "size": 3386586,
+          "sha256": "f00663b3bad07d0a1a0d5d924e54bf4832550be9e3ae70cc251164c77b6f1d4f"
+        },
+        {
+          "file": "sv_in.ttpack.gz",
+          "size": 7013392,
+          "sha256": "a8848e3bcbdff742e7f098f7235a771d96b357a377473f854a5de9796decdcda"
+        }
+      ]
+    },
+    {
+      "code": "ta",
+      "name_fa": "تامیلی",
+      "name_native": "தமிழ்",
+      "name_en": "Tamil",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ta.ttpack.gz",
+          "size": 3396960,
+          "sha256": "45d16374d3617e8913857df7e593417acf3c8f01ff0a954dcb56635f9edb2ac5"
+        },
+        {
+          "file": "ta_in.ttpack.gz",
+          "size": 6996051,
+          "sha256": "51ecd2f0f3ca0f25df4170c712f9cda0729408f9f82143225e3561afaf2f008a"
+        }
+      ]
+    },
+    {
+      "code": "te",
+      "name_fa": "تلوگو",
+      "name_native": "తెలుగు",
+      "name_en": "Telugu",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "te.ttpack.gz",
+          "size": 3405337,
+          "sha256": "cdf6f83590fc070edc5b6c4c1bac1eb47ab72ade63359507e030f7a476b4ee91"
+        },
+        {
+          "file": "te_in.ttpack.gz",
+          "size": 6998664,
+          "sha256": "71e5cbfe86f8a091995003d18d619c7ce659b3c1dc3bf0f8603c4a2cf4d8fec9"
+        }
+      ]
+    },
+    {
+      "code": "tg",
+      "name_fa": "تاجیکی",
+      "name_native": "Тоҷикӣ",
+      "name_en": "Tajik",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "tg.ttpack.gz",
+          "size": 3395179,
+          "sha256": "e975c2de5be92a68bf7b982d20bacb4f16327b13128d14482c82f58ad3eba87c"
+        },
+        {
+          "file": "tg_in.ttpack.gz",
+          "size": 7012117,
+          "sha256": "115c2c10e08b324c6dcb879d8e09450f9736a29f04c251619fb3d5abe8dc5ff4"
+        }
+      ]
+    },
+    {
+      "code": "th",
+      "name_fa": "تایلندی",
+      "name_native": "ไทย",
+      "name_en": "Thai",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "th.ttpack.gz",
+          "size": 3412928,
+          "sha256": "c8ee260389223a8b3fb00c782cd6941d6c4f042a93b1994efed2224d644bdd05"
+        },
+        {
+          "file": "th_in.ttpack.gz",
+          "size": 7017665,
+          "sha256": "689ee8fae191b3a12a7ca2aff159bb078c9c9ec8be47b9310ad207fad0023d39"
+        }
+      ]
+    },
+    {
+      "code": "tk",
+      "name_fa": "ترکمنی",
+      "name_native": "Türkmençe",
+      "name_en": "Turkmen",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "tk.ttpack.gz",
+          "size": 3380901,
+          "sha256": "9183b864a2dcaa7cd4d672a758826953933869f522e66608d0a5d589ec76761b"
+        },
+        {
+          "file": "tk_in.ttpack.gz",
+          "size": 6994813,
+          "sha256": "3aa07987c0288f5242a1fe4fbe0a0b6a4df3f20fcde8c31e1aadda73509cff92"
+        }
+      ]
+    },
+    {
+      "code": "tl",
+      "name_fa": "تاگالوگ",
+      "name_native": "Tagalog",
+      "name_en": "Tagalog",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "tl.ttpack.gz",
+          "size": 3377164,
+          "sha256": "c82b97a07a7ff0815a1b6aed4c5dc2a976bf9cbb04e76ddadf8a6a360bc542cf"
+        },
+        {
+          "file": "tl_in.ttpack.gz",
+          "size": 7002192,
+          "sha256": "a708fd33de09245224d961dea2543d61a58b7a95a41de66a10e04c9b48481a45"
+        }
+      ]
+    },
+    {
+      "code": "tr",
+      "name_fa": "ترکی استانبولی",
+      "name_native": "Türkçe",
+      "name_en": "Turkish",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "tr.ttpack.gz",
+          "size": 3386264,
+          "sha256": "4b0abd500cf4d40918f9856764c3c5f1d1c1d73fd3cd7a436e6fa21cd154c921"
+        },
+        {
+          "file": "tr_in.ttpack.gz",
+          "size": 6998549,
+          "sha256": "2e46bfab4de68295d6449f9ae988a14d1a82fe09e91d1c04f85ac360cbd26a56"
+        }
+      ]
+    },
+    {
+      "code": "tt",
+      "name_fa": "تاتاری",
+      "name_native": "Татар",
+      "name_en": "Tatar",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "tt.ttpack.gz",
+          "size": 3396973,
+          "sha256": "51d12e4f7d4e805f28791695f79040e5c874144cf8e847c7a25f951f2b842af6"
+        },
+        {
+          "file": "tt_in.ttpack.gz",
+          "size": 7001421,
+          "sha256": "521c81c2bf24e29ac91dfc939f2cbcb610e0442bf138b593c91c1c80d7f82338"
+        }
+      ]
+    },
+    {
+      "code": "uk",
+      "name_fa": "اوکراینی",
+      "name_native": "Українська",
+      "name_en": "Ukrainian",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "uk.ttpack.gz",
+          "size": 3388325,
+          "sha256": "3474364633db79a59ebbc6f93a3fea3b02f2498c0d00ddac35c65672daf222c4"
+        },
+        {
+          "file": "uk_in.ttpack.gz",
+          "size": 7006911,
+          "sha256": "9f46461fc7eaa5e3396e16a36b8f52101152a58613296cb2e10dc7ba90cb21b9"
+        }
+      ]
+    },
+    {
+      "code": "ur",
+      "name_fa": "اردو",
+      "name_native": "اردو",
+      "name_en": "Urdu",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "ur.ttpack.gz",
+          "size": 3383618,
+          "sha256": "1ba75d0da261dbe9d50325a256336e5e19606a3c20686ba518e4f6e5e5ef96cf"
+        },
+        {
+          "file": "ur_in.ttpack.gz",
+          "size": 7011668,
+          "sha256": "595be19e7c0bcfddce2a1f3a8e16a3daf2d2548b6a02bea562df54acf92e553a"
+        }
+      ]
+    },
+    {
+      "code": "uz",
+      "name_fa": "ازبکی",
+      "name_native": "Oʻzbek",
+      "name_en": "Uzbek",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "uz.ttpack.gz",
+          "size": 3391899,
+          "sha256": "cffafc8ce5ac5b3b4205855ec0807767ef8a6cf7ca0b0e395dcc2c5515ad8bb9"
+        },
+        {
+          "file": "uz_in.ttpack.gz",
+          "size": 7009632,
+          "sha256": "8152a2a9d2bf4702b8ab418aaa8d8d712d8490d9375284730f454844e2abc146"
+        }
+      ]
+    },
+    {
+      "code": "vi",
+      "name_fa": "ویتنامی",
+      "name_native": "Tiếng Việt",
+      "name_en": "Vietnamese",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "vi.ttpack.gz",
+          "size": 3367444,
+          "sha256": "19dc32c9ece14d0aecef3c802caea3bc2c53d232679e41ba8ab4f9b541a68bc8"
+        },
+        {
+          "file": "vi_in.ttpack.gz",
+          "size": 6990790,
+          "sha256": "e5013edce0b8f6eb302b15b13af3d23d974230558c6e3cccf3a46d2d1c6a56cb"
+        }
+      ]
+    },
+    {
+      "code": "yue",
+      "name_fa": "کانتونی",
+      "name_native": "粵語",
+      "name_en": "Cantonese",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "yue.ttpack.gz",
+          "size": 3371774,
+          "sha256": "2e59899ce6e9310e9eba25c351fc398bf9926ca1e3a7f9e3c52a465fce3ecc45"
+        },
+        {
+          "file": "yue_in.ttpack.gz",
+          "size": 6975699,
+          "sha256": "80a08dd6ddce6ea419762dd77800250bf65ce30609ff9692b70cda3ce9a49bdb"
+        }
+      ]
+    },
+    {
+      "code": "zh",
+      "name_fa": "چینی",
+      "name_native": "中文",
+      "name_en": "Chinese",
+      "bundled": false,
+      "packs": [
+        {
+          "file": "zh.ttpack.gz",
+          "size": 3374439,
+          "sha256": "d47ae42daf47c09174c355e9b4447f2cc4c7ceed9b3c1acb7d46531b194abaac"
+        },
+        {
+          "file": "zh_in.ttpack.gz",
+          "size": 7000540,
+          "sha256": "a6ed93462a371f4043e5817effe8c952d51cc897709bb680a10576b81e498c73"
+        }
+      ]
+    }
+  ]
+}

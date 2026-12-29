@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt xml:lang="en" xmlns="http://www.w3.org/2006/10/ttaf1" xmlns:tts="http://www.w3.org/2006/10/ttaf1#styling">
+  <head><styling><style xml:id="s1" tts:color="white"/></styling></head>
+  <body><div>
+    <p begin="1.0s" end="3.5s" style="s1">Where is the station?</p>
+    <p begin="4.0s" dur="2.0s">Turn left here.</p>
+  </div></body>
+</tt>

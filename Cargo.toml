@@ -1,0 +1,61 @@
+[package]
+name = "tinyasrsub"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Offline subtitle translator into Persian, powered by tinytranslate"
+license = "Apache-2.0"
+repository = "https://github.com/Mar-mir/tinyasrSub2"
+build = "build.rs"
+
+[lib]
+name = "tinyasrsub"
+path = "src/lib.rs"
+
+[[bin]]
+name = "tinyasrSub"
+path = "src/main.rs"
+required-features = ["gui"]
+
+[[bin]]
+name = "tinyasrsub-cli"
+path = "src/bin/cli.rs"
+
+[features]
+default = ["gui"]
+gui = ["dep:iced", "dep:open"]
+embed-models = []
+
+[dependencies]
+tinytranslate = { git = "https://github.com/dkaraush/tinytranslate", rev = "7a5531ca12c0712394664dd7dc9f94d888c9a6c5" }
+encoding_rs = "0.8"
+chardetng = "1"
+regex = "1"
+flate2 = "1"
+sha2 = "0.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+directories = "6"
+ureq = { version = "3", default-features = false }
+iced = { version = "=0.14.0", optional = true, default-features = false, features = ["wgpu", "tiny-skia", "advanced-shaping", "svg", "tokio", "thread-pool", "x11", "wayland"] }
+open = { version = "5", optional = true }
+
+[target.'cfg(windows)'.dependencies]
+rfd = "0.15"
+# SChannel with the Windows certificate store and the system proxy.
+ureq = { version = "3", default-features = false, features = ["native-tls-no-default", "win-system-proxy"] }
+
+[target.'cfg(not(windows))'.dependencies]
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[target.'cfg(windows)'.build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
