@@ -92,6 +92,21 @@ jobs:
             Get-Content -Encoding utf8 "dist\samples\$code.fa.srt"
           }
 
+      - name: Thread and beam comparison on 100 cues
+        shell: pwsh
+        run: |
+          $bin = "target\x86_64-pc-windows-msvc\release"
+          $env:TINYASRSUB_MODELS_DIR = "$PWD\empty-models"
+          $env:TINYASRSUB_PACKS_DIR = "$env:RUNNER_TEMP\packs-smoke"
+          python scripts/make-long-srt.py short.srt 100
+          foreach ($th in @(1, 2, 4)) {
+            $env:TINYASRSUB_THREADS = "$th"
+            $r = & "$bin\tinyasrsub-cli.exe" translate short.srt --out "$env:RUNNER_TEMP\s.srt" 2>$null | Select-String "translation:"
+            "threads $th beam 4: $r"
+            $r = & "$bin\tinyasrsub-cli.exe" translate short.srt --fast --out "$env:RUNNER_TEMP\s.srt" 2>$null | Select-String "translation:"
+            "threads $th beam 1: $r"
+          }
+
       - name: Timing on a 1000 cue file
         shell: pwsh
         run: |

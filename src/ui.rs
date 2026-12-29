@@ -8,8 +8,8 @@
 use iced::alignment::{Horizontal, Vertical};
 use iced::futures::channel::mpsc;
 use iced::widget::{
-    button, checkbox, column, container, pick_list, progress_bar, row, scrollable, space, svg,
-    text, text_input, Column, Row,
+    button, checkbox, column, container, pick_list, progress_bar, scrollable, space, svg, text,
+    text_input, Column, Row,
 };
 use iced::{
     border, event, window, Background, Border, Color, Element, Event, Font, Length, Subscription,

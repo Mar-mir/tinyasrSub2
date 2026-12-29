@@ -14,8 +14,9 @@ lines = [
     "Let's get out of here before they see us.",
 ]
 out = sys.argv[1] if len(sys.argv) > 1 else "long.srt"
+count = int(sys.argv[2]) if len(sys.argv) > 2 else 1000
 with open(out, "w", encoding="utf-8", newline="\r\n") as f:
-    for i in range(1000):
+    for i in range(count):
         s = i * 3000
         e = s + 2500
         def ts(ms):

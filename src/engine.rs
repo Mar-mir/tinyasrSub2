@@ -16,6 +16,12 @@ pub const MAX_LINE: usize = 42;
 
 /// Sensible thread count: physical parallelism minus one, between 1 and 8.
 pub fn default_threads() -> usize {
+    if let Some(n) = std::env::var("TINYASRSUB_THREADS")
+        .ok()
+        .and_then(|v| v.parse::<usize>().ok())
+    {
+        return n.clamp(1, 16);
+    }
     std::thread::available_parallelism()
         .map(|n| n.get().saturating_sub(1))
         .unwrap_or(2)
