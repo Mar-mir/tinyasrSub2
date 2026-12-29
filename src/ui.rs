@@ -114,26 +114,27 @@ fn rtl_col<'a>(items: Vec<Element<'a, Message>>) -> Column<'a, Message> {
 }
 
 fn t<'a>(s: impl ToString) -> iced::widget::Text<'a> {
-    text(s.to_string())
-        .font(FONT)
-        .color(TEXT)
-        .align_x(Horizontal::Right)
+    text(s.to_string()).font(FONT).color(TEXT)
 }
 
 fn muted<'a>(s: impl ToString) -> iced::widget::Text<'a> {
-    text(s.to_string())
-        .font(FONT)
-        .size(14)
-        .color(MUTED)
-        .align_x(Horizontal::Right)
+    text(s.to_string()).font(FONT).size(14).color(MUTED)
 }
 
 fn heading<'a>(s: impl ToString) -> iced::widget::Text<'a> {
-    text(s.to_string())
-        .font(FONT_BOLD)
-        .size(18)
-        .color(TEXT)
+    text(s.to_string()).font(FONT_BOLD).size(18).color(TEXT)
+}
+
+/// Fixed width box with its content on the right.
+///
+/// Text widgets are never given `align_x(Right)` here. cosmic text already
+/// places a right to left paragraph at the right edge of its box, and iced
+/// would shift it a second time out of view.
+fn fixed<'a>(content: impl Into<Element<'a, Message>>, width: f32) -> Element<'a, Message> {
+    container(content)
+        .width(width)
         .align_x(Horizontal::Right)
+        .into()
 }
 
 fn hex_color(s: &str) -> Option<Color> {
@@ -589,8 +590,8 @@ pub fn run() -> iced::Result {
         .font(include_bytes!("../assets/fonts/Vazirmatn-Bold.ttf").as_slice())
         .default_font(FONT)
         .window(window::Settings {
-            size: iced::Size::new(900.0, 720.0),
-            min_size: Some(iced::Size::new(720.0, 560.0)),
+            size: iced::Size::new(860.0, 640.0),
+            min_size: Some(iced::Size::new(640.0, 460.0)),
             icon,
             ..Default::default()
         })
@@ -661,6 +662,9 @@ impl App {
             },
             |_| Message::Tick,
         );
+        if std::env::var("TINYASRSUB_AUTOSTART").is_ok() {
+            return (app, warm.chain(Task::done(Message::Translate)));
+        }
         (app, warm)
     }
 
@@ -1212,6 +1216,7 @@ impl App {
             container(t("فارسی"))
                 .padding([6, 12])
                 .width(140)
+                .align_x(Horizontal::Right)
                 .style(|_t| container::Style {
                     background: Some(Background::Color(PANEL_2)),
                     border: Border {
@@ -1343,7 +1348,7 @@ impl App {
         }
 
         scrollable(rtl_col(col).spacing(16).padding(iced::Padding {
-            right: 0.0,
+            right: 16.0,
             left: 10.0,
             top: 0.0,
             bottom: 0.0,
@@ -1525,7 +1530,7 @@ impl App {
         };
         let setting_row =
             |label: &str, w: Element<'static, Message>| -> Element<'static, Message> {
-                rtl_row(vec![t(label.to_string()).width(180).into(), w])
+                rtl_row(vec![fixed(t(label.to_string()), 180.0), w])
                     .spacing(12)
                     .into()
             };
@@ -1591,19 +1596,19 @@ impl App {
             ))
             .into(),
             rtl_row(vec![
-                muted("مدل ترجمه").width(120).into(),
+                fixed(muted("مدل ترجمه"), 120.0),
                 t("tinytranslate ساخته dkaraush").into(),
             ])
             .spacing(8)
             .into(),
             rtl_row(vec![
-                muted("مجوز").width(120).into(),
+                fixed(muted("مجوز"), 120.0),
                 t(ltr("Apache License 2.0")).into(),
             ])
             .spacing(8)
             .into(),
             rtl_row(vec![
-                muted("نسخه مدل").width(120).into(),
+                fixed(muted("نسخه مدل"), 120.0),
                 t(ltr(&tinyasrsub::TINYTRANSLATE_COMMIT[..12])).into(),
             ])
             .spacing(8)
@@ -1693,7 +1698,7 @@ impl App {
         }
 
         scrollable(rtl_col(col).spacing(16).padding(iced::Padding {
-            right: 0.0,
+            right: 16.0,
             left: 10.0,
             top: 0.0,
             bottom: 0.0,
@@ -1771,11 +1776,13 @@ impl App {
         ])
         .spacing(0)
         .width(Length::Fill);
-        let size = muted(format!(
-            "{} مگابایت",
-            fa_num(langpack::mib(l.download_size()))
-        ))
-        .width(110);
+        let size = fixed(
+            muted(format!(
+                "{} مگابایت",
+                fa_num(langpack::mib(l.download_size()))
+            )),
+            110.0,
+        );
         let action: Element<'a, Message> = if l.bundled {
             muted("همراه برنامه").into()
         } else if let Some(d) = downloading {
@@ -1845,7 +1852,7 @@ impl App {
                     .then(|| Message::DownloadLang(l.code.clone())),
             )
         };
-        container(rtl_row(vec![names.into(), size.into(), action]).spacing(12))
+        container(rtl_row(vec![names.into(), size, action]).spacing(12))
             .padding([6, 10])
             .width(Length::Fill)
             .style(|_t| container::Style {

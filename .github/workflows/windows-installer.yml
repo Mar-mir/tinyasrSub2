@@ -185,9 +185,11 @@ jobs:
           [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr h);
           public struct RECT { public int Left, Top, Right, Bottom; } }
           "@
-          function Shot($name, $screen) {
+          function Shot($name, $screen, $auto) {
             $env:TINYASRSUB_START_SCREEN = $screen
+            if ($auto) { $env:TINYASRSUB_AUTOSTART = "1" } else { Remove-Item Env:TINYASRSUB_AUTOSTART -ErrorAction SilentlyContinue }
             $env:TINYASRSUB_OPEN_FILE = "$PWD\tests\samples\sample_bom_crlf.srt"
+            Remove-Item "$PWD\tests\samples\sample_bom_crlf.fa.srt" -ErrorAction SilentlyContinue
             $p = Start-Process -FilePath $exe -PassThru
             Start-Sleep -Seconds 10
             $p.Refresh()
@@ -204,9 +206,10 @@ jobs:
             $bmp.Save("dist\screenshots\$name.png")
             Stop-Process -Id $p.Id -Force
           }
-          Shot "main" "main"
-          Shot "settings" "settings"
-          foreach ($n in @("main", "settings")) {
+          Shot "main" "main" $false
+          Shot "settings" "settings" $false
+          Shot "done" "main" $true
+          foreach ($n in @("main", "settings", "done")) {
             $b = [Convert]::ToBase64String([IO.File]::ReadAllBytes("dist\screenshots\$n.png"))
             "SCREENSHOT-$n-BEGIN"
             for ($i = 0; $i -lt $b.Length; $i += 4000) { "B64 " + $b.Substring($i, [Math]::Min(4000, $b.Length - $i)) }
